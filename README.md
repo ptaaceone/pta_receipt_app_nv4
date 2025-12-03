@@ -1,0 +1,1 @@
+# pta_receipt_app_nv4
